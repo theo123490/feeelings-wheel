@@ -1,0 +1,25 @@
+.wheel-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+.wheel-image {
+    width: 90%;
+    object-fit: cover;
+    user-select: none;
+    cursor: grab;
+}
+
+.wheel-image.dragging {
+    cursor: grabbing;
+}
+
+.wheel-image-wrapper {
+    position: relative;
+    min-height: calc(90vh * 1.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
