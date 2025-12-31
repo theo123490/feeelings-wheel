@@ -1,0 +1,16 @@
+/* Primary cell styling */
+.primary-cell {
+  transition: background-color 0.2s ease;
+  background-color: var(--background-color);
+  cursor: pointer;
+  text-align: center;
+  vertical-align: top;
+  color: white;
+  border-radius: 8px;
+  font-size: 36px;
+}
+
+.primary-cell:hover {
+  background-color: var(--hover-color);
+  
+}

@@ -1,9 +1,13 @@
 import feelingsWheelImage from '../assets/feelings-wheel-new-2.webp'
 import './Wheel.css'
 import React, { useState, useRef } from 'react';
+export interface FeelingsWheelProps {
+  rotation: number;
+  onRotationChange: (rotation: number) => void;
+}
 
-export default function FeelingsWheel() {
-  const [rotation, setRotation] = useState<number>(0);
+export default function FeelingsWheel( {rotation, onRotationChange}: FeelingsWheelProps) {
+  // const [rotation, setRotation] = useState<number>(0); 
   const [isDragging, setIsDragging] = useState<boolean>(false);
   const imgRef = useRef<HTMLImageElement>(null);
   const startAngleRef = useRef<number>(0);
@@ -25,7 +29,7 @@ export default function FeelingsWheel() {
     if (!isDragging) return;
     
     const currentAngle = getAngle(e);
-    setRotation(currentAngle - startAngleRef.current);
+    onRotationChange(currentAngle - startAngleRef.current);
   };
 
   const handleMouseUp = () => {
