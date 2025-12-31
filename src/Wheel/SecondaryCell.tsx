@@ -1,18 +1,19 @@
-import type { FeelingsWheelProps } from './Wheel';
 import './SecondaryCell.css';
 import { darkenColor } from '../utils/colorUtils';
 
-interface SecondaryCellProps extends FeelingsWheelProps {
+interface SecondaryCellProps {
+    onRotationChange: (angle: number) => void;
     secondary: Record<string, any>;
     backgroundColor: string;
 }
 
-interface TertiaryCellProps extends FeelingsWheelProps {
+interface TertiaryCellProps {
+    onRotationChange: (angle: number) => void;
     tertiary: Record<string, any>;
     backgroundColor: string;
 }
 
-export default function SecondaryCell({rotation, onRotationChange, secondary, backgroundColor} : SecondaryCellProps) {
+export default function SecondaryCell({onRotationChange, secondary, backgroundColor} : SecondaryCellProps) {
     const secondaryColor = darkenColor(backgroundColor, 0.15);
     const secondaryHoverColor = darkenColor(backgroundColor, 0.4);
     const cells = [];
@@ -36,7 +37,6 @@ export default function SecondaryCell({rotation, onRotationChange, secondary, ba
                 <td className="secondary-cell-content">
                     {key}
                     <TertiaryCell
-                    rotation={rotation}
                     onRotationChange={onRotationChange}
                     tertiary={secondary[key]}
                     backgroundColor={backgroundColor}
@@ -57,7 +57,7 @@ export default function SecondaryCell({rotation, onRotationChange, secondary, ba
     )
 }
 
-function TertiaryCell({rotation, onRotationChange, tertiary, backgroundColor}: TertiaryCellProps) {
+function TertiaryCell({onRotationChange, tertiary, backgroundColor}: TertiaryCellProps) {
     const tertiaryColor = darkenColor(backgroundColor, 0.3);
     const tertiaryHoverColor = darkenColor(backgroundColor, 0.5);
     

@@ -9,18 +9,16 @@ interface TableProperties {
     keyName: string;
     keyObject: object
     backgroundColor: string;
-    rotation: number;
     onRotationChange: (angle: number) => void;
     angle: number;
 }
 
-export default function Table({rotation, onRotationChange} : FeelingsWheelProps) {
+export default function Table({onRotationChange} : FeelingsWheelProps) {
     const cells = [
         <PrimaryTable 
             keyName="Happy" 
             keyObject={angles.Happy} 
             backgroundColor="#e88605" 
-            rotation={rotation} 
             onRotationChange={onRotationChange} 
             angle={angles.Happy["angle"]}
         />
@@ -29,7 +27,6 @@ export default function Table({rotation, onRotationChange} : FeelingsWheelProps)
             keyName="Surprised" 
             keyObject={angles.Surprised} 
             backgroundColor="#49745f" 
-            rotation={rotation} 
             onRotationChange={onRotationChange} 
             angle={angles.Surprised["angle"]}
         />
@@ -38,7 +35,6 @@ export default function Table({rotation, onRotationChange} : FeelingsWheelProps)
             keyName="Bad" 
             keyObject={angles.Bad} 
             backgroundColor="#522f7a" 
-            rotation={rotation} 
             onRotationChange={onRotationChange} 
             angle={angles.Bad["angle"]}
         />
@@ -47,7 +43,6 @@ export default function Table({rotation, onRotationChange} : FeelingsWheelProps)
             keyName="Fearful" 
             keyObject={angles.Fearful} 
             backgroundColor="#d1288b" 
-            rotation={rotation} 
             onRotationChange={onRotationChange} 
             angle={angles.Fearful["angle"]}
         />
@@ -56,7 +51,6 @@ export default function Table({rotation, onRotationChange} : FeelingsWheelProps)
             keyName="Angry" 
             keyObject={angles.Angry} 
             backgroundColor="#cf2d3e" 
-            rotation={rotation} 
             onRotationChange={onRotationChange} 
             angle={angles.Angry["angle"]}
         />
@@ -65,7 +59,6 @@ export default function Table({rotation, onRotationChange} : FeelingsWheelProps)
             keyName="Disgusted" 
             keyObject={angles.Disgusted} 
             backgroundColor="#b35c30" 
-            rotation={rotation} 
             onRotationChange={onRotationChange} 
             angle={angles.Disgusted["angle"]}
         />
@@ -74,7 +67,6 @@ export default function Table({rotation, onRotationChange} : FeelingsWheelProps)
             keyName="Sad" 
             keyObject={angles.Sad} 
             backgroundColor="#332b54" 
-            rotation={rotation} 
             onRotationChange={onRotationChange} 
             angle={angles.Sad["angle"]}
         />
@@ -91,7 +83,7 @@ export default function Table({rotation, onRotationChange} : FeelingsWheelProps)
     )
 }
 
-function PrimaryTable({keyName, keyObject, backgroundColor,  rotation, onRotationChange, angle}: TableProperties) : React.ReactElement
+function PrimaryTable({keyName, keyObject, backgroundColor, onRotationChange, angle}: TableProperties) : React.ReactElement
 {    
     const hoverColor = darkenColor(backgroundColor, 0.3);
     
@@ -107,7 +99,6 @@ function PrimaryTable({keyName, keyObject, backgroundColor,  rotation, onRotatio
         >
             {keyName}
             <SecondaryCell
-            rotation={rotation}
             onRotationChange={onRotationChange}
             secondary={keyObject}
             backgroundColor={backgroundColor}
