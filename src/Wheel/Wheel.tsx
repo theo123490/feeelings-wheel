@@ -61,7 +61,8 @@ export default function FeelingsWheel( {rotation, onRotationChange}: FeelingsWhe
       <div className="wheel-image-wrapper">
         <img
           ref={imgRef}
-          src={feelingsWheelImage}
+          // src={feelingsWheelImage}
+          src='https://feelingswheel.com/feelings-wheel-new-2.webp'
           alt="Interactive Feelings Wheel"
           className={`wheel-image ${isDragging ? 'dragging' : ''}`}
           style={{ 
