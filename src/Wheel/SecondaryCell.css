@@ -78,9 +78,8 @@
 }
 
 .tertiary-cell-content {
-    font-size: 0.8em;
     color: white;
     width: 100%;
     text-align: center;
-    font-size: 12px;
+    font-size: 20px;
 }

@@ -22,7 +22,7 @@ export default function Table({rotation, onRotationChange} : FeelingsWheelProps)
             backgroundColor="#e88605" 
             rotation={rotation} 
             onRotationChange={onRotationChange} 
-            angle={10}
+            angle={angles.Happy["angle"]}
         />
         ,
         <PrimaryTable 
@@ -31,7 +31,7 @@ export default function Table({rotation, onRotationChange} : FeelingsWheelProps)
             backgroundColor="#49745f" 
             rotation={rotation} 
             onRotationChange={onRotationChange} 
-            angle={20}
+            angle={angles.Surprised["angle"]}
         />
         ,
         <PrimaryTable 
@@ -40,7 +40,7 @@ export default function Table({rotation, onRotationChange} : FeelingsWheelProps)
             backgroundColor="#522f7a" 
             rotation={rotation} 
             onRotationChange={onRotationChange} 
-            angle={30}
+            angle={angles.Bad["angle"]}
         />
         ,
         <PrimaryTable 
@@ -49,7 +49,7 @@ export default function Table({rotation, onRotationChange} : FeelingsWheelProps)
             backgroundColor="#d1288b" 
             rotation={rotation} 
             onRotationChange={onRotationChange} 
-            angle={40}
+            angle={angles.Fearful["angle"]}
         />
         ,
         <PrimaryTable 
@@ -58,7 +58,7 @@ export default function Table({rotation, onRotationChange} : FeelingsWheelProps)
             backgroundColor="#cf2d3e" 
             rotation={rotation} 
             onRotationChange={onRotationChange} 
-            angle={50}
+            angle={angles.Angry["angle"]}
         />
         ,
         <PrimaryTable 
@@ -67,7 +67,7 @@ export default function Table({rotation, onRotationChange} : FeelingsWheelProps)
             backgroundColor="#b35c30" 
             rotation={rotation} 
             onRotationChange={onRotationChange} 
-            angle={60}
+            angle={angles.Disgusted["angle"]}
         />
         ,
         <PrimaryTable 
@@ -76,7 +76,7 @@ export default function Table({rotation, onRotationChange} : FeelingsWheelProps)
             backgroundColor="#332b54" 
             rotation={rotation} 
             onRotationChange={onRotationChange} 
-            angle={70}
+            angle={angles.Sad["angle"]}
         />
     ]
     
@@ -112,7 +112,6 @@ function PrimaryTable({keyName, keyObject, backgroundColor,  rotation, onRotatio
             secondary={keyObject}
             backgroundColor={backgroundColor}
             />
-
         </td>
     )
 }

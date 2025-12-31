@@ -15,15 +15,17 @@ interface TertiaryCellProps extends FeelingsWheelProps {
 export default function SecondaryCell({rotation, onRotationChange, secondary, backgroundColor} : SecondaryCellProps) {
     const secondaryColor = darkenColor(backgroundColor, 0.15);
     const secondaryHoverColor = darkenColor(backgroundColor, 0.4);
-    
     const cells = [];
     for (const key in secondary) {
+        if (key == "angle") {
+            continue
+        }
         cells.push(
             <tr 
                 key={key} 
                 onClick={(e) => {
                     e.stopPropagation();
-                    onRotationChange(100);
+                    onRotationChange(secondary[key]["angle"]);
                 }}
                 className="secondary-cell-row"
                 style={{
@@ -33,7 +35,12 @@ export default function SecondaryCell({rotation, onRotationChange, secondary, ba
             >
                 <td className="secondary-cell-content">
                     {key}
-                    <TertiaryCell rotation={rotation} onRotationChange={onRotationChange} tertiary={secondary[key]} backgroundColor={backgroundColor} />
+                    <TertiaryCell
+                    rotation={rotation}
+                    onRotationChange={onRotationChange}
+                    tertiary={secondary[key]}
+                    backgroundColor={backgroundColor}
+                    />
                 </td>
             </tr>
         );
@@ -56,12 +63,15 @@ function TertiaryCell({rotation, onRotationChange, tertiary, backgroundColor}: T
     
     const cells = [];
     for (const key in tertiary) {
+        if (key == "angle") {
+            continue
+        }
         cells.push(                    
                 <div className="tertiary-cell-row"
                     key={key} 
                     onClick={(e) => {
                         e.stopPropagation();
-                        onRotationChange(200);
+                        onRotationChange(tertiary[key]["angle"]);
                     }}
                     style={{
                         '--background-color': tertiaryColor,

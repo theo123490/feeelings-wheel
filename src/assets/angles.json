@@ -1,0 +1,228 @@
+{
+  "Happy": {
+    "Optimistic": {
+      "Inspired": { "angle": 236.5 },
+      "Hopeful": { "angle": 232 },
+      "angle": 235
+    },
+    "Trusting": {
+      "intimate": { "angle": 228 },
+      "Sensitive": { "angle": 224 },
+      "angle": 226
+    },
+    "Peaceful": {
+      "Thankful": { "angle": 219 },
+      "Loving": { "angle": 215 },
+      "angle": 217
+    },
+    "Powerful": {
+      "Creative": { "angle": 210.7 },
+      "Courageous": { "angle": 206 },
+      "angle": 208
+    },
+    "Accepted": {
+      "Valued": { "angle": 202 },
+      "Respected": { "angle": 198 },
+      "angle": 200
+    },
+    "Proud": {
+      "Confident": { "angle": 193 },
+      "Succesful": { "angle": 188 },
+      "angle": 191
+    },
+    "Interested": {
+      "Inquisitive": { "angle": 184 },
+      "Curious": { "angle": 180 },
+      "angle": 182
+    },
+    "Content": {
+      "Joyful": { "angle": 176 },
+      "Free": { "angle": 171 },
+      "angle": 173
+    },
+    "Playful": {
+      "Cheeky": { "angle": 167 },
+      "Aroused": { "angle": 163 },
+      "angle": 164.5
+    },
+    "angle" : 198
+  },
+  "Surprised": {
+    "Excited": {
+      "Energetic": { "angle": 158 },
+      "Eager": { "angle": 153 },
+      "angle": 155
+    },
+    "Amazed": {
+      "Awe": { "angle": 150 },
+      "Astonished": { "angle": 145 },
+      "angle": 147
+    },
+    "Confused": {
+      "Perplexed": { "angle": 141 },
+      "Disillusioned": { "angle": 136 },
+      "angle": 138.5
+    },
+    "Startled": {
+      "Dismayed": { "angle": 132 },
+      "Shocked": { "angle": 127 },
+      "angle": 130
+    },
+    "angle" : 142
+  },
+  "Bad": {
+    "Tired": {
+      "Unfocused": { "angle": 122.5 },
+      "Sleepy": { "angle": 118.5 },
+      "angle": 120
+    },
+    "Stressed": {
+      "Out of Control": { "angle": 114 },
+      "Overwhelmed": { "angle": 109.5 },
+      "angle": 111.5
+    },
+    "Busy": {
+      "Rushed": { "angle": 105 },
+      "Pressured": { "angle": 101 },
+      "angle": 103
+    },
+    "Bored": {
+      "Apathetic": { "angle": 97 },
+      "Indifferent": { "angle": 93 },
+      "angle": 95
+    },
+    "angle" : 107
+  },
+  "Fearful": {
+    "Scared": {
+      "Helpless": { "angle": 87 },
+      "Frightened": { "angle": 83 },
+      "angle": 85
+    },
+    "Anxious": {
+      "Overwhelmed": { "angle": 79 },
+      "Worried": { "angle": 75 },
+      "angle": 77
+    },
+    "Insecure": {
+      "Inadequate": { "angle": 70 },
+      "Inferior": { "angle": 65 },
+      "angle": 68
+    },
+    "Weak": {
+      "Worthless": { "angle": 61 },
+      "Insignificant": { "angle": 57 },
+      "angle": 59
+    },
+    "Rejected": {
+      "Excluded": { "angle": 52 },
+      "Persecuted": { "angle": 48 },
+      "angle": 50
+    },
+    "Threatened": {
+      "Nervous": { "angle": 44 },
+      "Exposed": { "angle": 40 },
+      "angle": 42
+    },
+    "angle" : 63
+  },
+  "Angry": {
+    "Let Down": {
+      "Betrayed": { "angle": 35 },
+      "Resentful": { "angle": 30.5 },
+      "angle": 33
+    },
+    "Humiliated": {
+      "Disrespected": { "angle": 26 },
+      "Ridiculed": { "angle": 21.5 },
+      "angle": 24
+    },
+    "Bitter": {
+      "Indignant": { "angle": 17 },
+      "Violated": { "angle": 12.5 },
+      "angle": 15
+    },
+    "Mad": {
+      "Furious": { "angle": 8 },
+      "Jealous": { "angle": 4.5 },
+      "angle": 6
+    },
+    "Aggressive": {
+      "Provoked": { "angle": 0 },
+      "Hostile": { "angle": -4.5 },
+      "angle": -2
+    },
+    "Frustrated": {
+      "Annoyed": { "angle": -9 },
+      "Infuriated": { "angle": -13.5 },
+      "angle": -11
+    },
+    "Distant": {
+      "Withdrawn": { "angle": -17 },
+      "Numb": { "angle": -22.5 },
+      "angle": -20
+    },
+    "Critical": {
+      "Skeptical": { "angle": -26 },
+      "Dismissive": { "angle": -31.5 },
+      "angle": -29
+    },
+    "angle" : 0
+  },
+  "Disgusted": {
+    "Disapproving": {
+      "Judgmental": { "angle": -35 },
+      "Embarrassed": { "angle": -40 },
+      "angle": -38
+    },
+    "Disappointed": {
+      "Appalled": { "angle": -44 },
+      "Revolted": { "angle": -49 },
+      "angle": -46
+    },
+    "Awful": {
+      "Nauseated": { "angle": -53 },
+      "Detestable": { "angle": -57 },
+      "angle": -55
+    },
+    "Repelled": {
+      "Horrified": { "angle": -61 },
+      "Hesitant": { "angle": -65 },
+      "angle": -63
+    },
+    "angle" : -51
+  },
+  "Sad": {
+    "Hurt": {
+      "Embarrassed": { "angle": -70 },
+      "Disappointed": { "angle": -75 },
+      "angle": -72
+    },
+    "Depressed": {
+      "Inferior": { "angle": -79 },
+      "Empty": { "angle": -83 },
+      "angle": -81
+    },
+    "Guilty": {
+      "Remorseful": { "angle": -88 },
+      "Ashamed": { "angle": -92 },
+      "angle": -90
+    },
+    "Despair": {
+      "Powerless": { "angle": -96.5 },
+      "Grief": { "angle": -101.5 },
+      "angle": -99
+    },
+    "Vulnerable": {
+      "Fragile": { "angle": -105 },
+      "Victimized": { "angle": -110 },
+      "angle": -108
+    },
+    "Lonely": {
+      "Abandoned": { "angle": -114 },
+      "Isolated": { "angle": -118.5 },
+      "angle": -116.5
+    },
+    "angle" : -91
+  }
+}
